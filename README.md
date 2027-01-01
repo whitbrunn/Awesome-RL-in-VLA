@@ -102,6 +102,7 @@ Robotics Startup Founder Sergey Levine is Building Robots for Your Home (and Wor
 - Reinforcement Learning Course by David Silver, UCL, 2015. [[slides](https://davidstarsilver.wordpress.com/teaching/)]
 - ME5418: Machine Learning in Robotics by Prof Guillaume, NUS, Fall 2025 (unfortunately not publicly available yet 😢)
 - Embodied-AI-Guide by TianxingChen. [[code](https://github.com/TianxingChen/Embodied-AI-Guide)]
+- BotsTest AI Lab — Zero-install browser 3D robotics & VLA simulation lab (74 robots, 41 tasks, OXE/LeRobot/OpenPI workbench). [[website](https://ai.botstest.com/)]
 
 ## Contact
 For any suggestions or contributions, please feel free to open an issue or submit a pull request. You are also welcome to reach out me for further questions via email at [maij@u.nus.edu](mailto:maij@u.nus.edu)!
